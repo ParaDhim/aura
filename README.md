@@ -2,7 +2,7 @@
 
 Aura Pro is a world-class, multi-modal AI workstation designed for high-performance quantitative analysis, creative generation, and developer productivity. Wrapped in a premium, glassmorphic UI, it integrates the power of multiple state-of-the-art AI models into a unified, professional studio experience.
 
-![Aura Quant Terminal](/Users/parasdhiman/.gemini/antigravity/brain/533cbe0f-de07-4060-9b24-a4723a259418/aura_quant_specialist_terminal_1775215209121.png)
+![Aura Quant Terminal](assets/aura_quant_terminal.png)
 
 ## Key Features
 
