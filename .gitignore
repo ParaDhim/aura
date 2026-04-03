@@ -1,0 +1,21 @@
+# Dependency management
+node_modules/
+
+# Environment variables
+.env
+*.local
+
+# Build artifacts
+dist/
+build/
+
+# IDE & OS files
+.DS_Store
+.vscode/
+.idea/
+.npm/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
